@@ -1,7 +1,7 @@
 # KAFKA CONSUMER WITH SPRINGBOOT
 
 #### Summary
-This project is a sample implementation of consuming a Kafka topic message using Spring Boot. The EventServic service serves a KafkaListener to any messages published to a topic ("test-topic").  A separate project, springboot-db-kafka, serves as the producer of the Kafka topic.
+This project is a sample implementation of consuming a Kafka topic message using Spring Boot. The EventService service serves a KafkaListener to any messages published to the topic ("test-topic").  A separate project/repository, springboot-db-kafka, serves as the producer/publisher to the Kafka topic.
 
 #### Tools used
 - Docker
